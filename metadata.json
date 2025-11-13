@@ -1,0 +1,7 @@
+{
+  "name": "ESP32 Sensor Dashboard",
+  "description": "A modern dashboard to visualize real-time data from three sensors and a camera feed, simulating an ESP32 monitoring system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
